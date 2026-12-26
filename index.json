@@ -1,26 +1,6 @@
 {
-  "generated": 1798198413,
+  "generated": 1798282794,
   "extensions": [
-    {
-      "repo": "patrickiel/excalidraw",
-      "id": "excalidraw",
-      "name": "Excalidraw",
-      "version": "0.2.1",
-      "api": 1,
-      "description": "Excalidraw drawings in den: a .excalidraw file's Preview is Excalidraw itself, saving each change to the file.",
-      "icon_url": "https://raw.githubusercontent.com/patrickiel/excalidraw/HEAD/icon.svg",
-      "readme_url": "https://raw.githubusercontent.com/patrickiel/excalidraw/HEAD/README.md"
-    },
-    {
-      "repo": "patrickiel/git-graph",
-      "id": "git-graph",
-      "name": "Git Graph",
-      "version": "0.7.0",
-      "api": 1,
-      "description": "The repository's commits as a graph, with branch and commit actions, like vscode-git-graph.",
-      "icon_url": "https://raw.githubusercontent.com/patrickiel/git-graph/HEAD/icon.svg",
-      "readme_url": "https://raw.githubusercontent.com/patrickiel/git-graph/HEAD/README.md"
-    },
     {
       "repo": "patrickiel/slidev",
       "id": "slidev",
@@ -30,16 +10,6 @@
       "description": "Slidev decks in den: the slides as an outline, a live preview in the browser that follows the cursor, and the dev server one click away.",
       "icon_url": "https://raw.githubusercontent.com/patrickiel/slidev/HEAD/icon.svg",
       "readme_url": "https://raw.githubusercontent.com/patrickiel/slidev/HEAD/README.md"
-    },
-    {
-      "repo": "patrickiel/task-buttons",
-      "id": "task-buttons",
-      "name": "Task Buttons",
-      "version": "0.4.0",
-      "api": 1,
-      "description": "The tasks in .vscode/tasks.json as buttons in den's title bar, like VS Code's Tasks extension.",
-      "icon_url": "https://raw.githubusercontent.com/patrickiel/task-buttons/HEAD/icon.svg",
-      "readme_url": "https://raw.githubusercontent.com/patrickiel/task-buttons/HEAD/README.md"
     }
   ]
 }
